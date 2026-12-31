@@ -109,4 +109,4 @@ The code, accounts and documentation end up with you.
 
 <sub>Client code stays private, so most of our work is shown here as live sites rather than repositories.</sub>
 
-[LinkedIn](https://www.linkedin.com/in/sassuo-inc-16303b307/) · [Instagram](https://www.instagram.com/sassuo_/) · [YouTube](https://www.youtube.com/@sassuo)
+**Follow us:** [LinkedIn](https://www.linkedin.com/in/sassuo-inc-16303b307/) · [Instagram](https://www.instagram.com/sassuo_/) · [YouTube](https://www.youtube.com/@sassuo) · [X](https://x.com/sassuoc)
