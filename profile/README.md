@@ -90,6 +90,10 @@ AutoLabs is the product and engineering studio of [Sassuo Inc.](https://sassuo.c
 
 **Tools we work with:** TypeScript, Next.js, React, Three.js, GSAP, Tailwind CSS, Supabase, Capacitor and WordPress.
 
+## Free Claude skills
+
+We share some of what we've learned as [five free skills for Claude](https://github.com/autolabs-sassuo/skills). They help you find what to automate, plan a local business site, track photo permissions, tell a founder's story, and check a site before launch.
+
 ## How a project runs
 
 1. **Discover.** We map how the work really runs today and agree what success looks like.
